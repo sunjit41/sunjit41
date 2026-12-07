@@ -17,6 +17,7 @@
 ![AI-200](badges/ai-200.webp)
 ![AB-620](badges/ab-620.webp)
 ![DP-800](badges/dp-800.webp)
+![SC-500](badges/sc-500.webp)
 ![AI-901](badges/ai-901.webp)
 ![AZ-900](badges/az-900.webp)
 ![DP-900](badges/dp-900.webp)
