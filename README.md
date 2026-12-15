@@ -13,7 +13,7 @@
 
 ## 🏅 My Microsoft Certifications
 ![AB-100](badges/ab-100.webp)
-![AZ-104](badges/ai-104.webp)
+![AZ-104](badges/az-104.webp)
 ![AI-103](badges/ai-103.webp)
 ![AI-200](badges/ai-200.webp)
 ![AB-620](badges/ab-620.webp)
