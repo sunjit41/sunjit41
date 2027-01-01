@@ -1,7 +1,7 @@
 
 # Hi there, I'm Sunjit S. Nair 👋
 
-## 🏅 My GitHub Certifications
+## My GitHub Certifications
 ![GH-100](badges/gh-100.webp)
 ![GH-200](badges/gh-200.webp)
 ![GH-300](badges/gh-300.webp)
@@ -11,9 +11,11 @@
 
 ---
 
-## 🏅 My Microsoft Certifications
+## Microsoft Expert Certifications
 ![AB-100](badges/ab-100.webp)
 ![AI-500](badges/ai-500.webp)
+
+## Microsoft Associate Certifications
 ![AZ-104](badges/az-104.webp)
 ![AZ-700](badges/az-700.webp)
 ![AI-103](badges/ai-103.webp)
@@ -21,6 +23,8 @@
 ![AB-620](badges/ab-620.webp)
 ![DP-800](badges/dp-800.webp)
 ![SC-500](badges/sc-500.webp)
+
+## Microsoft Fundamentals Certifications
 ![AI-901](badges/ai-901.webp)
 ![AZ-900](badges/az-900.webp)
 ![DP-900](badges/dp-900.webp)
